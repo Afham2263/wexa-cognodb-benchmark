@@ -1,0 +1,6 @@
+platform,status,reason,nodes,relationships,node_ingest_per_second,relationship_ingest_per_second,total_load_seconds,point_lookup_p50_ms,point_lookup_p95_ms,indexed_lookup_p50_ms,indexed_lookup_p95_ms,traversal_1_hop_p50_ms,traversal_1_hop_p95_ms,traversal_2_hop_p50_ms,traversal_2_hop_p95_ms,traversal_3_hop_p50_ms,traversal_3_hop_p95_ms,aggregation_p50_ms,aggregation_p95_ms,mixed_duration_seconds,mixed_total_operations,mixed_qps,mixed_successful_operations,mixed_failed_operations,mixed_read_operations,mixed_write_operations,mixed_concurrency,mixed_configured_read_ratio,resource_information
+cognodb,SKIPPED,"Missing required environment variables: COGNODB_URI, COGNODB_PASSWORD",,,,,,,,,,,,,,,,,,,,,,,,,,,Not observable
+neo4j,SKIPPED,"Missing required environment variables: NEO4J_URI, NEO4J_USER, NEO4J_PASSWORD",,,,,,,,,,,,,,,,,,,,,,,,,,,Not observable
+memgraph,SKIPPED,Missing required environment variables: MEMGRAPH_URI,,,,,,,,,,,,,,,,,,,,,,,,,,,Not observable
+falkordb,SKIPPED,Missing required environment variables: FALKORDB_HOST,,,,,,,,,,,,,,,,,,,,,,,,,,,Not observable
+arangodb,SKIPPED,"Missing required environment variables: ARANGO_URL, ARANGO_USER, ARANGO_PASSWORD, ARANGO_DATABASE",,,,,,,,,,,,,,,,,,,,,,,,,,,Not observable

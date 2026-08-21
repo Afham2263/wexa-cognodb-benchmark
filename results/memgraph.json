@@ -1,0 +1,30 @@
+{
+  "benchmark_config": {
+    "batch_size": 1000,
+    "concurrency": 10,
+    "edges_path": "C:\\Users\\Afham\\OneDrive\\Desktop\\wexa_assignment\\data\\edges.csv",
+    "mixed_operations": 1000,
+    "nodes_path": "C:\\Users\\Afham\\OneDrive\\Desktop\\wexa_assignment\\data\\nodes.csv",
+    "query_timeout_seconds": 60.0,
+    "random_seed": 2025,
+    "read_iterations": 100,
+    "read_ratio": 0.8,
+    "warmup_iterations": 20
+  },
+  "client": {
+    "implementation": "CPython",
+    "machine": "AMD64",
+    "operating_system": "Windows-11-10.0.26200-SP0",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "python": "3.13.6"
+  },
+  "completed_at_utc": "2026-08-21T05:17:29.346635+00:00",
+  "dataset": {},
+  "metrics": {},
+  "platform": "memgraph",
+  "reason": "Missing required environment variables: MEMGRAPH_URI",
+  "resource_info": "Not observable",
+  "schema_version": "1.0",
+  "started_at_utc": "2026-08-21T05:17:29.346589+00:00",
+  "status": "SKIPPED"
+}
